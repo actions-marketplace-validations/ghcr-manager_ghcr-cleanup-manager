@@ -26,16 +26,16 @@ jobs:
           persist-credentials: false
 
       - name: Ensure workflow actions use immutable refs
-        uses: joshjohanning/ensure-immutable-actions@95f404c7ba212d486ec843666f0ffbd080959f63 # v2.7.1
+        uses: joshjohanning/ensure-immutable-actions@a3c9e17c30b3d5d1a5eb39776c9789810615d738 # v2.7.4
         with:
           include-first-party: "true"
           exclude-workflows: ".github/workflows/manual-run_scan.yml,test_scenario-executor.yml,test_scenario-executor-matrix.yml,test_scenario-graph-matrix.yml"
           write-job-summary: ${{ inputs.write-job-summary || 'on-failure-only' }}
 
       - name: Set up Node.js
-        uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: "24"
+          node-version: "26"
           cache: npm
 
       - name: Install dependencies

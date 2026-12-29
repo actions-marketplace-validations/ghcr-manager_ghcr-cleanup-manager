@@ -18,7 +18,7 @@ jobs:
       packages: write
     steps:
       - name: Cleanup old images
-        uses: ghcr-manager/ghcr-cleanup-manager@3fea6c863f901f992c4996ac07d2680cdf8cae6b # v1.1.12
+        uses: ghcr-manager/ghcr-cleanup-manager@5fd4439bf9f4695f1786d618bf230cf6858022db # v1.1.18
         with:
           command: cleanup
           token: ${{ github.token }}
